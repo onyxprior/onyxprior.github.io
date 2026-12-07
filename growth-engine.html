@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ONYX PRIOR Growth Engine — Logiciel personnel local</title>
+  <meta name="description" content="Présentation honnête d'ONYX PRIOR Growth Engine, logiciel personnel local sous Windows dédié au catalogue musical et à la distribution officielle." />
+  <link rel="canonical" href="https://onyxprior.github.io/growth-engine.html" />
+  <meta property="og:site_name" content="ONYX PRIOR" />
+  <meta property="og:title" content="ONYX PRIOR Growth Engine — Logiciel personnel local" />
+  <meta property="og:description" content="Application locale Windows (127.0.0.1) pour la gestion de catalogue musical, le montage vidéo local et les connexions API officielles." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://onyxprior.github.io/growth-engine.html" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ONYX PRIOR Growth Engine",
+    "operatingSystem": "Windows 11",
+    "applicationCategory": "MultimediaApplication",
+    "url": "https://onyxprior.github.io/growth-engine.html",
+    "author": {
+      "@type": "MusicGroup",
+      "name": "ONYX PRIOR"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>ONYX PRIOR</span>
+      </a>
+      <nav id="nav-links" class="nav-links" aria-label="Navigation principale">
+        <a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a>
+        <a href="growth-engine.html" aria-current="page" data-fr="Growth Engine" data-en="Growth Engine">Growth Engine</a>
+        <a href="privacy.html" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+        <a href="terms.html" data-fr="Conditions" data-en="Terms">Conditions</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-toggle" type="button">EN</button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-fr="Menu" data-en="Menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero reveal">
+      <span class="eyebrow" data-fr="Logiciel personnel local · Windows" data-en="Personal Local Software · Windows">Logiciel personnel local · Windows</span>
+      <h1>ONYX PRIOR Growth Engine</h1>
+      <p class="lead" data-fr="Outil interne exécuté exclusivement en local sur la machine de l'artiste (127.0.0.1) pour organiser le catalogue audio, produire des visuels et préparer les publications officielles." data-en="Internal tool running exclusively locally on the artist's machine (127.0.0.1) to organize the audio catalog, produce visuals, and prepare official posts.">
+        Outil interne exécuté exclusivement en local sur la machine de l'artiste (127.0.0.1) pour organiser le catalogue audio, produire des visuels et préparer les publications officielles.
+      </p>
+    </section>
+
+    <section class="section reveal">
+      <div class="grid-3">
+        <article class="card">
+          <h3 data-fr="Exécution 100 % locale" data-en="100% Local Execution">Exécution 100 % locale</h3>
+          <p data-fr="Le serveur applicatif écoute uniquement sur l'interface locale (127.0.0.1). Les fichiers audio maîtres et la base SQLite restent sur le poste de l'artiste." data-en="The application server listens only on the local loopback interface (127.0.0.1). Master audio files and the SQLite database remain on the artist's computer.">
+            Le serveur applicatif écoute uniquement sur l'interface locale (127.0.0.1). Les fichiers audio maîtres et la base SQLite restent sur le poste de l'artiste.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 data-fr="Création audio &amp; vidéo" data-en="Audio &amp; Video Creation">Création audio &amp; vidéo</h3>
+          <p data-fr="Analyse musicale locale, synchronisation des paroles, rendu MP4 via FFmpeg et génération visuelle locale sous contrôle de l'artiste." data-en="Local music analysis, lyrics synchronization, MP4 rendering via FFmpeg, and local visual generation under the artist's control.">
+            Analyse musicale locale, synchronisation des paroles, rendu MP4 via FFmpeg et génération visuelle locale sous contrôle de l'artiste.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 data-fr="Connexions OAuth officielles" data-en="Official OAuth Connections">Connexions OAuth officielles</h3>
+          <p data-fr="Intégration directe avec les API officielles YouTube (Google), Meta (Facebook / Instagram) et TikTok Content Posting API v2 (OAuth 2.0 PKCE)." data-en="Direct integration with official YouTube (Google), Meta (Facebook / Instagram), and TikTok Content Posting API v2 (OAuth 2.0 PKCE).">
+            Intégration directe avec les API officielles YouTube (Google), Meta (Facebook / Instagram) et TikTok Content Posting API v2 (OAuth 2.0 PKCE).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="card">
+        <h2 class="section-title" data-fr="Principes de sécurité et de contrôle" data-en="Security & Control Principles">Principes de sécurité et de contrôle</h2>
+        <ul>
+          <li data-fr="Aucune publication publique automatique sans confirmation explicite de l'utilisateur (mode brouillon ou privé privilégié lors des tests)." data-en="No automatic public posting without explicit user confirmation (draft or private mode prioritized during testing).">
+            Aucune publication publique automatique sans confirmation explicite de l'utilisateur (mode brouillon ou privé privilégié lors des tests).
+          </li>
+          <li data-fr="Identifiants et jetons OAuth chiffrés localement via Windows DPAPI pour la session de l'utilisateur courant." data-en="OAuth credentials and tokens encrypted locally via Windows DPAPI for the current user session.">
+            Identifiants et jetons OAuth chiffrés localement via Windows DPAPI pour la session de l'utilisateur courant.
+          </li>
+          <li data-fr="Aucun serveur tiers intermédiaire, aucune télémétrie externe et aucune collecte de données de visiteurs tiers." data-en="No third-party intermediary server, no external telemetry, and no collection of third-party visitor data.">
+            Aucun serveur tiers intermédiaire, aucune télémétrie externe et aucune collecte de données de visiteurs tiers.
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span data-fr="© ONYX PRIOR — Growth Engine (outil personnel)." data-en="© ONYX PRIOR — Growth Engine (personal tool).">© ONYX PRIOR — Growth Engine (outil personnel).</span>
+      <div class="footer-links">
+        <a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a>
+        <a href="privacy.html" data-fr="Politique de confidentialité" data-en="Privacy Policy">Politique de confidentialité</a>
+        <a href="terms.html" data-fr="Conditions d'utilisation" data-en="Terms of Service">Conditions d'utilisation</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
